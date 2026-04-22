@@ -1,0 +1,8 @@
+config.yaml
+*.pyc
+__pycache__/
+*.bak
+*.bak-*
+*.bak_*
+.venv/
+venv/
