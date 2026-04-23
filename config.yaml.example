@@ -3,22 +3,20 @@ sites:
   domain: hdhome.org
   attendance_url: https://hdhome.org/attendance.php
   cookies: c_secure_uid=YOUR_UID; c_secure_pass=YOUR_PASS; c_secure_ssl=eWVhaA%3D%3D; c_secure_tracker_ssl=eWVhaA%3D%3D; c_secure_login=bm9wZQ%3D%3D
-  already_text: 已经签到过了
-  success_text: 签到成功
   enabled: true
 
 - name: Ourbits
   domain: ourbits.club
   attendance_url: https://ourbits.club/attendance.php
   cookies: ourbits_jwt=YOUR_JWT_TOKEN
-  already_text: 已经签到过了
-  success_text: 签到成功
   enabled: true
 
 - name: Audiences
   domain: audiences.me
   attendance_url: https://audiences.me/attendance.php
   cookies: c_secure_uid=YOUR_UID; c_secure_pass=YOUR_PASS; c_secure_ssl=eWVhaA%3D%3D; c_secure_tracker_ssl=eWVhaA%3D%3D; c_secure_login=bm9wZQ%3D%3D
-  already_text: 已经签到过了
-  success_text: 签到成功
   enabled: true
+
+# 可选字段 (已有默认值，无需配置):
+# already_text: 已经签到过了    # 已签到页面文字
+# success_text: 签到成功        # 签到成功文字

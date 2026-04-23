@@ -6,3 +6,5 @@ __pycache__/
 *.bak_*
 .venv/
 venv/
+logs/
+last_results.json
